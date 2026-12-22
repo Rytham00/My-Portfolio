@@ -7,3 +7,31 @@
    -- blue: #B8CDD5;
    -- cream: #F8F2E9;
 }
+body {
+   margin: 0;
+   background color: var(--background);
+   color: var(--cream);
+}
+
+.nav-links {
+   display: flex;
+   gap: 24px;
+   list-style: none;
+   padding: 0;
+}
+
+nav{
+   display: flex;
+   justify-content: space-between;
+   align-itmes: center;
+   padding: 20px 5%;
+}
+
+.logo{
+   font-size: 28px;
+   font-weight: bold;
+   color: var(--cream);
+   text-decoration: none;
+}
+
+
