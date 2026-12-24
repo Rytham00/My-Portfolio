@@ -1,0 +1,47 @@
+/*Portfolio V2*/
+
+:root {
+   --background: #1A1020;
+   --purple: #682D65;
+   --lilac: #B29ABA;
+   --blue: #B8CDD5;
+   --cream: #F8F2E9;
+}
+body {
+   margin: 0;
+   background-color: var(--background);
+   color: var(--cream);
+}
+
+.nav-links {
+   display: flex;
+   gap: 24px;
+   list-style: none;
+   padding: 0;
+   transition: color 0.3s ease;
+}
+
+.nav-links a {
+   color: var(--cream);
+   text-decoration: none;
+   transition: color 0.3s ease;
+}
+.nav-links a:hover{
+   color: var(--lilac);
+}
+
+nav{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 5%;
+}
+
+.logo{
+   font-size: 28px;
+   font-weight: bold;
+   color: var(--cream);
+   text-decoration: none;
+}
+
+
