@@ -1,0 +1,20 @@
+```
+My-Portfolio/
+│
+├── index.html
+├── about.html
+├── projects.html
+├── achievements.html
+├── experience.html
+├── beyond-code.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    └── images/
+```
